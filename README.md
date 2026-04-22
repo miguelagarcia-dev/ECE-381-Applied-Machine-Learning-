@@ -33,10 +33,9 @@ A semester of hands-on ML covering everything from regression basics to deployin
 
 | File | Description |
 |------|-------------|
-| `Final Project/FinalProjectECE381 (1) (1).ipynb` | Main notebook — data collection, ResNet18 training, live inference + socket client |
-| `Final Project/FinalProject381PygameScript (1) (1).txt` | Pygame server script — receives predictions and renders visualization |
-| `Final Project/Final Project Report- ECE 381 (1).pdf` | Full write-up |
-| `Final Project/IMG_5593 (1).MOV` | Demo video |
+| [FinalProjectECE381.ipynb](Final%20Project/FinalProjectECE381.ipynb) | Main notebook — data collection, ResNet18 training, live inference + socket client |
+| [FinalProject381PygameScript.py](Final%20Project/FinalProject381PygameScript.py) | Pygame server script — receives predictions and renders visualization |
+| [Final Project Report.pdf](Final%20Project/Final%20Project%20Report.pdf) | Full write-up |
 
 ---
 
@@ -45,21 +44,21 @@ A semester of hands-on ML covering everything from regression basics to deployin
 ### Lab 1 — Regression
 Intro to supervised learning. Built and evaluated regression models, explored feature relationships, got comfortable with the ML workflow in Python.
 
-`Lab 1 Regression.pdf.pdf`
+[Lab1_Regression.pdf](Lab1_Regression.pdf)
 
 ---
 
 ### Lab 2 — Reinforcement Learning
 Implemented a Policy Gradient agent to solve the LunarLander-v2 environment from OpenAI Gym. The network was a 4-layer MLP (8 → 256 → 128 → 64 → 4) trained over 500 batches.
 
-`Lab 2/Lab2_Reinforcement_Learning_(2).ipynb` · `Lab 2/Lab 2_ Reinforcement Learning (1).pdf`
+[Lab2_Reinforcement_Learning.ipynb](Lab%202/Lab2_Reinforcement_Learning.ipynb) · [Lab2_Reinforcement_Learning.pdf](Lab%202/Lab2_Reinforcement_Learning.pdf)
 
 ---
 
 ### Lab 3 — Jetson Nano (Parts 1 & 2)
 Hands-on labs deploying ML models directly on the Jetson Nano. Covered camera setup, model inference on-device, and working with NVIDIA's edge AI toolchain.
 
-`Jetson Nano Lab 3.1.pdf` · `Jetson Nano Lab 3.2.pdf`
+[Jetson_Nano_Lab3.1.pdf](Jetson_Nano_Lab3.1.pdf) · [Jetson_Nano_Lab3.2.pdf](Jetson_Nano_Lab3.2.pdf)
 
 ---
 
